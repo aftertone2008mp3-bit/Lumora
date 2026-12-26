@@ -1,0 +1,6 @@
+{
+  "name": "LUMORA",
+  "description": "A cinematic discovery and streaming destination for movies, television series, and anime with editorial monographs and integrated Vidly playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

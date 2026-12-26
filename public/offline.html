@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#080B10" />
+    <title>Offline — LUMORA</title>
+    <link rel="icon" type="image/svg+xml" href="/lumora-mark.svg" />
+    <style>
+      :root {
+        --lumora-bg: #080B10;
+        --lumora-surface: #111821;
+        --lumora-elevated: #1B2632;
+        --lumora-text: #F2EEE5;
+        --lumora-muted: #A2AAB4;
+        --lumora-accent: #C6A875;
+        --lumora-accent-hover: #D3B889;
+        --lumora-border: #303B47;
+      }
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        background: var(--lumora-bg);
+        color: var(--lumora-text);
+        font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        min-height: 100dvh;
+      }
+      .card {
+        width: 100%;
+        max-width: 420px;
+        padding: 40px 28px;
+        text-align: center;
+        background: var(--lumora-surface);
+        border: 1px solid var(--lumora-border);
+        border-radius: 16px;
+      }
+      .mark {
+        width: 56px;
+        height: 56px;
+        margin: 0 auto 20px;
+        display: block;
+      }
+      .wordmark {
+        font-size: 11px;
+        letter-spacing: 0.34em;
+        text-transform: uppercase;
+        color: var(--lumora-muted);
+        margin: 0 0 20px;
+      }
+      h1 {
+        font-size: 22px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        margin: 0 0 10px;
+        color: var(--lumora-text);
+      }
+      p {
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--lumora-muted);
+        margin: 0 0 28px;
+      }
+      button {
+        appearance: none;
+        border: 0;
+        border-radius: 10px;
+        background: var(--lumora-accent);
+        color: var(--lumora-bg);
+        font-family: inherit;
+        font-size: 14px;
+        font-weight: 600;
+        padding: 12px 26px;
+        cursor: pointer;
+        transition: background 150ms ease;
+      }
+      button:hover { background: var(--lumora-accent-hover); }
+    </style>
+  </head>
+  <body>
+    <main class="card" role="main">
+      <svg class="mark" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path fill="#F2EEE5" d="M 142 36 C 122 36, 98 48, 82 68 C 66 88, 60 116, 66 142 C 72 168, 92 192, 118 202 C 130 207, 142 208, 150 206 C 128 198, 110 182, 102 160 C 92 134, 96 102, 112 78 C 121 64, 134 52, 149 44 C 148 41, 145 36, 142 36 Z" />
+        <path fill="#F2EEE5" d="M 122 68 C 107 90, 104 116, 118 134 C 130 150, 156 160, 166 178 C 173 191, 168 206, 155 218 C 166 218, 178 212, 185 200 C 195 182, 190 160, 174 146 C 158 132, 136 122, 128 104 C 122 91, 122 79, 122 68 Z" />
+        <path fill="#F2EEE5" d="M 182 60 L 188 86 L 214 92 L 188 98 L 182 124 L 176 98 L 150 92 L 176 86 Z" />
+      </svg>
+      <p class="wordmark">LUMORA</p>
+      <h1>You are offline</h1>
+      <p>
+        Live catalogs and video playback require an internet connection. Reconnect and try again to continue watching.
+      </p>
+      <button type="button" onclick="window.location.reload()">Try Again</button>
+    </main>
+  </body>
+</html>
